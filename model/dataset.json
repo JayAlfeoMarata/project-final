@@ -1,0 +1,5994 @@
+{
+ "ingredients": {
+  "Rice": {
+   "unit": "cup",
+   "price": 3.28,
+   "pack": {
+    "label": "1 kg",
+    "amount": 16.13,
+    "price": 52.9
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "bigas",
+    "kanin",
+    "white rice",
+    "cooked rice",
+    "sinaing"
+   ]
+  },
+  "Pandesal": {
+   "unit": "pc",
+   "price": 2.73,
+   "pack": {
+    "label": "pack (10 pcs)",
+    "amount": 10,
+    "price": 27.25
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "pan de sal",
+    "bread rolls",
+    "pinoy pandesal"
+   ]
+  },
+  "Loaf bread": {
+   "unit": "slice",
+   "price": 3.67,
+   "pack": {
+    "label": "loaf (12 slices)",
+    "amount": 12,
+    "price": 44
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "tasty",
+    "sliced bread",
+    "sandwich bread",
+    "tinapay",
+    "pinoy tasty"
+   ]
+  },
+  "Pancit canton": {
+   "unit": "pack",
+   "price": 16,
+   "pack": {
+    "label": "1 pack",
+    "amount": 1,
+    "price": 16
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "canton",
+    "lucky me canton",
+    "stir fry noodles"
+   ]
+  },
+  "Instant noodles": {
+   "unit": "pack",
+   "price": 10,
+   "pack": {
+    "label": "1 pack",
+    "amount": 1,
+    "price": 10
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "lucky me",
+    "instant mami",
+    "cup noodles",
+    "noodles",
+    "nissin"
+   ]
+  },
+  "Macaroni": {
+   "unit": "g",
+   "price": 0.133,
+   "pack": {
+    "label": "pack (400 g)",
+    "amount": 400,
+    "price": 53
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "elbow macaroni"
+   ]
+  },
+  "Rolled oats": {
+   "unit": "g",
+   "price": 0.21,
+   "pack": {
+    "label": "pack (400 g)",
+    "amount": 400,
+    "price": 84
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "oats",
+    "oatmeal",
+    "quaker oats"
+   ]
+  },
+  "Mung beans": {
+   "unit": "g",
+   "price": 0.15,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 37.5
+   },
+   "category": "Rice & grains",
+   "group": "protein",
+   "aliases": [
+    "monggo",
+    "munggo",
+    "mongo",
+    "mung bean",
+    "monggo beans"
+   ]
+  },
+  "Eggs": {
+   "unit": "pc",
+   "price": 8.55,
+   "pack": null,
+   "category": "Eggs & dairy",
+   "group": "protein",
+   "aliases": [
+    "itlog",
+    "egg",
+    "chicken egg",
+    "eggs medium"
+   ]
+  },
+  "Evaporated milk": {
+   "unit": "ml",
+   "price": 0.167,
+   "pack": {
+    "label": "can (360 ml)",
+    "amount": 360,
+    "price": 60
+   },
+   "category": "Eggs & dairy",
+   "group": "other",
+   "aliases": [
+    "evap",
+    "gatas",
+    "milk",
+    "carnation"
+   ]
+  },
+  "Chicken": {
+   "unit": "g",
+   "price": 0.204,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 51
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "manok",
+    "chicken breast",
+    "chicken thigh",
+    "chicken leg",
+    "whole chicken",
+    "chicken parts"
+   ]
+  },
+  "Pork": {
+   "unit": "g",
+   "price": 0.34,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 85
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "baboy",
+    "liempo",
+    "pork belly",
+    "kasim",
+    "pork chop",
+    "pork shoulder"
+   ]
+  },
+  "Ground pork": {
+   "unit": "g",
+   "price": 0.328,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 82
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "giniling",
+    "minced pork",
+    "giniling na baboy",
+    "pork giniling"
+   ]
+  },
+  "Galunggong": {
+   "unit": "g",
+   "price": 0.308,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 77
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "round scad",
+    "galonggong",
+    "fresh fish",
+    "isda"
+   ]
+  },
+  "Bangus": {
+   "unit": "g",
+   "price": 0.263,
+   "pack": {
+    "label": "400 g",
+    "amount": 400,
+    "price": 105
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "milkfish",
+    "daing na bangus",
+    "bangrus"
+   ]
+  },
+  "Tilapia": {
+   "unit": "g",
+   "price": 0.162,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 40.5
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "st peter fish",
+    "tilapya"
+   ]
+  },
+  "Tuyo": {
+   "unit": "pc",
+   "price": 5,
+   "pack": {
+    "label": "pack (8 pcs)",
+    "amount": 8,
+    "price": 40
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "dried fish",
+    "daing",
+    "dried herring",
+    "tuyo fish",
+    "uga",
+    "pinakas"
+   ]
+  },
+  "Sardines": {
+   "unit": "can",
+   "price": 27.3,
+   "pack": {
+    "label": "1 can",
+    "amount": 1,
+    "price": 27.3
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "canned sardines",
+    "sardinas",
+    "555 sardines",
+    "ligo sardines",
+    "mega sardines"
+   ]
+  },
+  "Canned tuna": {
+   "unit": "can",
+   "price": 38,
+   "pack": {
+    "label": "1 can",
+    "amount": 1,
+    "price": 38
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "tuna",
+    "tuna flakes",
+    "century tuna",
+    "canned tuna flakes"
+   ]
+  },
+  "Corned beef": {
+   "unit": "can",
+   "price": 38,
+   "pack": {
+    "label": "1 can",
+    "amount": 1,
+    "price": 38
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "delimondo",
+    "purefoods corned beef",
+    "karne norte",
+    "carne norte",
+    "corn beef"
+   ]
+  },
+  "Luncheon meat": {
+   "unit": "can",
+   "price": 42.5,
+   "pack": {
+    "label": "1 can",
+    "amount": 1,
+    "price": 42.5
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "spam",
+    "tulip",
+    "ma ling",
+    "youngs town"
+   ]
+  },
+  "Hotdog": {
+   "unit": "pc",
+   "price": 11.3,
+   "pack": {
+    "label": "pack (10 pcs)",
+    "amount": 10,
+    "price": 113
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "hotdogs",
+    "tender juicy",
+    "jumbo hotdog",
+    "frankfurter"
+   ]
+  },
+  "Longganisa": {
+   "unit": "pc",
+   "price": 13.9,
+   "pack": {
+    "label": "pack (6 pcs)",
+    "amount": 6,
+    "price": 83.4
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "longaniza",
+    "sausage",
+    "skinless longganisa"
+   ]
+  },
+  "Tofu": {
+   "unit": "pc",
+   "price": 15,
+   "pack": {
+    "label": "1 block",
+    "amount": 1,
+    "price": 15
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "tokwa",
+    "tahu",
+    "bean curd",
+    "tokwa block"
+   ]
+  },
+  "Garlic": {
+   "unit": "clove",
+   "price": 0.625,
+   "pack": {
+    "label": "head (10 cloves)",
+    "amount": 10,
+    "price": 6.25
+   },
+   "category": "Vegetables & fruit",
+   "group": "other",
+   "aliases": [
+    "bawang",
+    "ajo",
+    "garlic cloves",
+    "ulo ng bawang",
+    "ahos"
+   ]
+  },
+  "Onion": {
+   "unit": "pc",
+   "price": 10,
+   "pack": {
+    "label": "1 pc",
+    "amount": 1,
+    "price": 10
+   },
+   "category": "Vegetables & fruit",
+   "group": "other",
+   "aliases": [
+    "sibuyas",
+    "red onion",
+    "white onion",
+    "sibuyas tagalog"
+   ]
+  },
+  "Tomato": {
+   "unit": "pc",
+   "price": 6.95,
+   "pack": {
+    "label": "1 pc",
+    "amount": 1,
+    "price": 6.95
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "kamatis",
+    "tomatoes",
+    "tomate"
+   ]
+  },
+  "Ginger": {
+   "unit": "g",
+   "price": 0.184,
+   "pack": {
+    "label": "50 g",
+    "amount": 50,
+    "price": 9.2
+   },
+   "category": "Vegetables & fruit",
+   "group": "other",
+   "aliases": [
+    "luya",
+    "ginger root",
+    "luy-a"
+   ]
+  },
+  "Eggplant": {
+   "unit": "pc",
+   "price": 15.7,
+   "pack": {
+    "label": "1 pc",
+    "amount": 1,
+    "price": 15.7
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "talong",
+    "aubergine"
+   ]
+  },
+  "Cabbage": {
+   "unit": "g",
+   "price": 0.165,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 41.3
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "repolyo",
+    "repolyo cabbage",
+    "green cabbage"
+   ]
+  },
+  "Sayote": {
+   "unit": "pc",
+   "price": 20.2,
+   "pack": {
+    "label": "1 pc",
+    "amount": 1,
+    "price": 20.2
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "chayote",
+    "sayote fruit"
+   ]
+  },
+  "Squash": {
+   "unit": "g",
+   "price": 0.0632,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 15.8
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "kalabasa",
+    "kabocha",
+    "pumpkin"
+   ]
+  },
+  "String beans": {
+   "unit": "g",
+   "price": 0.131,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 13.1
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "sitaw",
+    "long beans",
+    "yardlong beans",
+    "snake beans",
+    "latoy",
+    "balatong"
+   ]
+  },
+  "Okra": {
+   "unit": "g",
+   "price": 0.0974,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 9.74
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "okra",
+    "lady finger",
+    "ladys finger"
+   ]
+  },
+  "Bitter melon": {
+   "unit": "g",
+   "price": 0.139,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 34.8
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "ampalaya",
+    "bitter gourd",
+    "ampalaya fruit",
+    "margoso"
+   ]
+  },
+  "Kangkong": {
+   "unit": "g",
+   "price": 0.0934,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 23.3
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "water spinach",
+    "swamp cabbage",
+    "kangkong leaves"
+   ]
+  },
+  "Pechay": {
+   "unit": "g",
+   "price": 0.142,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 35.5
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "bok choy",
+    "pak choi",
+    "petsay",
+    "pechay baguio"
+   ]
+  },
+  "Malunggay": {
+   "unit": "cup",
+   "price": 1.35,
+   "pack": {
+    "label": "bundle (5 cups)",
+    "amount": 5,
+    "price": 6.75
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "moringa",
+    "malunggay leaves",
+    "dahon ng malunggay",
+    "balunggay"
+   ]
+  },
+  "Potato": {
+   "unit": "g",
+   "price": 0.162,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 40.5
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "patatas",
+    "potatoes",
+    "spuds"
+   ]
+  },
+  "Carrot": {
+   "unit": "g",
+   "price": 0.14,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 14
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "karot",
+    "carrots",
+    "carrots sliced"
+   ]
+  },
+  "Sweet potato": {
+   "unit": "g",
+   "price": 0.0989,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 24.7
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "kamote",
+    "camote",
+    "sweet potatoes",
+    "sweet potato"
+   ]
+  },
+  "Banana": {
+   "unit": "pc",
+   "price": 5.88,
+   "pack": {
+    "label": "comb (10 pcs)",
+    "amount": 10,
+    "price": 58.8
+   },
+   "category": "Vegetables & fruit",
+   "group": "fruit",
+   "aliases": [
+    "saging",
+    "saba",
+    "saging na saba",
+    "banana saba",
+    "cardava"
+   ]
+  },
+  "Calamansi": {
+   "unit": "pc",
+   "price": 1.06,
+   "pack": {
+    "label": "10 pcs",
+    "amount": 10,
+    "price": 10.6
+   },
+   "category": "Vegetables & fruit",
+   "group": "other",
+   "aliases": [
+    "kalamansi",
+    "calamondin",
+    "lemon",
+    "dayap"
+   ]
+  },
+  "Cooking oil": {
+   "unit": "tbsp",
+   "price": 2.49,
+   "pack": {
+    "label": "bottle (350 ml)",
+    "amount": 23.33,
+    "price": 58
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "oil",
+    "mantika",
+    "vegetable oil",
+    "coconut oil",
+    "minola"
+   ]
+  },
+  "Soy sauce": {
+   "unit": "tbsp",
+   "price": 0.9,
+   "pack": {
+    "label": "pouch (200 ml)",
+    "amount": 13.33,
+    "price": 12
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "toyo",
+    "soya sauce",
+    "silver swan",
+    "datu puti soy"
+   ]
+  },
+  "Vinegar": {
+   "unit": "tbsp",
+   "price": 0.675,
+   "pack": {
+    "label": "pouch (200 ml)",
+    "amount": 13.33,
+    "price": 9
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "suka",
+    "white vinegar",
+    "cane vinegar",
+    "sukang maasim",
+    "spiced vinegar"
+   ]
+  },
+  "Fish sauce": {
+   "unit": "tbsp",
+   "price": 1.8,
+   "pack": {
+    "label": "pouch (150 ml)",
+    "amount": 10,
+    "price": 18
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "patis",
+    "fish sauce patis",
+    "rufina patis"
+   ]
+  },
+  "Salt": {
+   "unit": "tsp",
+   "price": 0.204,
+   "pack": {
+    "label": "pack (500 g)",
+    "amount": 83.33,
+    "price": 17
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "asin",
+    "table salt",
+    "rock salt",
+    "sea salt"
+   ]
+  },
+  "Pepper": {
+   "unit": "tsp",
+   "price": 1.84,
+   "pack": {
+    "label": "sachet (25 g)",
+    "amount": 10.87,
+    "price": 20
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "paminta",
+    "black pepper",
+    "ground pepper",
+    "peppercorn"
+   ]
+  },
+  "Sugar": {
+   "unit": "tbsp",
+   "price": 1.32,
+   "pack": {
+    "label": "pack (500 g)",
+    "amount": 40,
+    "price": 53
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "asukal",
+    "white sugar",
+    "brown sugar",
+    "granulated sugar"
+   ]
+  },
+  "Bay leaf": {
+   "unit": "pc",
+   "price": 0.36,
+   "pack": {
+    "label": "pack (10 g)",
+    "amount": 33.33,
+    "price": 12
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "laurel",
+    "dahon ng laurel",
+    "laurel leaf",
+    "bay leaves"
+   ]
+  },
+  "Sinigang mix": {
+   "unit": "pack",
+   "price": 17,
+   "pack": {
+    "label": "sachet (22 g)",
+    "amount": 1,
+    "price": 17
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "knorr sinigang",
+    "maggi sinigang",
+    "sampalok mix",
+    "tamarind mix"
+   ]
+  },
+  "Peanut butter": {
+   "unit": "tbsp",
+   "price": 9.13,
+   "pack": {
+    "label": "jar (170 g)",
+    "amount": 10.63,
+    "price": 97
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "pb",
+    "skippy",
+    "lady's choice peanut butter",
+    "mantikilya ng mani"
+   ]
+  },
+  "Cocoa powder": {
+   "unit": "tbsp",
+   "price": 4.93,
+   "pack": {
+    "label": "pack (70 g)",
+    "amount": 14,
+    "price": 69
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "tablea",
+    "cocoa",
+    "chocolate powder",
+    "cocoa mix"
+   ]
+  },
+  "Coconut milk": {
+   "unit": "ml",
+   "price": 0.141,
+   "pack": {
+    "label": "coconut (300 ml)",
+    "amount": 300,
+    "price": 42.3
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "gata",
+    "kakang gata",
+    "coconut cream",
+    "kakang-gata"
+   ]
+  },
+  "Beef": {
+   "unit": "g",
+   "price": 0.522,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 131
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "baka",
+    "beef",
+    "karne ng baka",
+    "beef sirloin",
+    "beef brisket",
+    "beef shank",
+    "beef cubes",
+    "beef chuck",
+    "stewing beef"
+   ]
+  },
+  "Shrimp": {
+   "unit": "g",
+   "price": 0.505,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 50.5
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "hipon",
+    "sugpo",
+    "prawn",
+    "prawns",
+    "suahe",
+    "shrimps",
+    "fresh shrimp",
+    "pasayan",
+    "lukon"
+   ]
+  },
+  "Squid": {
+   "unit": "g",
+   "price": 0.485,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 121
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "pusit",
+    "calamari",
+    "squid rings",
+    "fresh squid",
+    "lokos",
+    "lukos"
+   ]
+  },
+  "Mussels": {
+   "unit": "g",
+   "price": 0.127,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 31.8
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "tahong",
+    "mussel",
+    "green mussels",
+    "fresh mussels"
+   ]
+  },
+  "Tulingan": {
+   "unit": "g",
+   "price": 0.297,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 74.3
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "frigate tuna",
+    "tulingan fish",
+    "bullet tuna"
+   ]
+  },
+  "Chicken liver": {
+   "unit": "g",
+   "price": 0.232,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 23.2
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "atay ng manok",
+    "chicken livers",
+    "atay"
+   ]
+  },
+  "Chicken gizzard": {
+   "unit": "g",
+   "price": 0.191,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 19.1
+   },
+   "category": "Meat & fish",
+   "group": "protein",
+   "aliases": [
+    "balun-balunan",
+    "gizzard",
+    "chicken gizzards"
+   ]
+  },
+  "Cucumber": {
+   "unit": "g",
+   "price": 0.112,
+   "pack": {
+    "label": "200 g",
+    "amount": 200,
+    "price": 22.4
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "pipino",
+    "cucumbers",
+    "sliced cucumber"
+   ]
+  },
+  "Patola": {
+   "unit": "g",
+   "price": 0.109,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 27.3
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "luffa",
+    "sponge gourd",
+    "ridged gourd"
+   ]
+  },
+  "Upo": {
+   "unit": "g",
+   "price": 0.0617,
+   "pack": {
+    "label": "500 g",
+    "amount": 500,
+    "price": 30.8
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "bottle gourd",
+    "calabash",
+    "upo squash"
+   ]
+  },
+  "Baguio beans": {
+   "unit": "g",
+   "price": 0.153,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 15.3
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "habichuelas",
+    "green beans",
+    "snap beans",
+    "french beans"
+   ]
+  },
+  "Radish": {
+   "unit": "g",
+   "price": 0.194,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 19.4
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "labanos",
+    "daikon",
+    "white radish"
+   ]
+  },
+  "Gabi": {
+   "unit": "g",
+   "price": 0.116,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 29
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "taro",
+    "gabi root",
+    "taro root"
+   ]
+  },
+  "Corn": {
+   "unit": "pc",
+   "price": 22.6,
+   "pack": {
+    "label": "1 pc",
+    "amount": 1,
+    "price": 22.6
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "mais",
+    "corn on the cob",
+    "sweet corn",
+    "corn cob",
+    "yellow corn"
+   ]
+  },
+  "Bell pepper": {
+   "unit": "g",
+   "price": 0.206,
+   "pack": {
+    "label": "150 g",
+    "amount": 150,
+    "price": 30.9
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "capsicum",
+    "red bell pepper",
+    "green bell pepper",
+    "sweet pepper"
+   ]
+  },
+  "Chili": {
+   "unit": "g",
+   "price": 0.158,
+   "pack": {
+    "label": "25 g",
+    "amount": 25,
+    "price": 3.95
+   },
+   "category": "Vegetables & fruit",
+   "group": "other",
+   "aliases": [
+    "siling labuyo",
+    "siling haba",
+    "green chili",
+    "red chili",
+    "chili pepper",
+    "sili",
+    "finger chili",
+    "katumbal"
+   ]
+  },
+  "Celery": {
+   "unit": "g",
+   "price": 0.174,
+   "pack": {
+    "label": "100 g",
+    "amount": 100,
+    "price": 17.4
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "kintsay",
+    "celery stalks",
+    "celery leaves"
+   ]
+  },
+  "Broccoli": {
+   "unit": "g",
+   "price": 0.212,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 53
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "broccoli florets"
+   ]
+  },
+  "Cauliflower": {
+   "unit": "g",
+   "price": 0.157,
+   "pack": {
+    "label": "250 g",
+    "amount": 250,
+    "price": 39.3
+   },
+   "category": "Vegetables & fruit",
+   "group": "vegetable",
+   "aliases": [
+    "cauliflower florets",
+    "cauliflower head"
+   ]
+  },
+  "Tomato sauce": {
+   "unit": "g",
+   "price": 0.183,
+   "pack": {
+    "label": "pouch (115 g)",
+    "amount": 115,
+    "price": 21
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "tomato sauce",
+    "sarsa ng kamatis"
+   ]
+  },
+  "Oyster sauce": {
+   "unit": "tbsp",
+   "price": 4.19,
+   "pack": {
+    "label": "sachet (30 g)",
+    "amount": 1.67,
+    "price": 7
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "oyster sauce",
+    "tausi sauce",
+    "mama sita oyster"
+   ]
+  },
+  "Butter": {
+   "unit": "tbsp",
+   "price": 4.34,
+   "pack": {
+    "label": "pack (100 g)",
+    "amount": 7.14,
+    "price": 31
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "mantikilya",
+    "margarine",
+    "buttercup",
+    "magnolia butter",
+    "unsalted butter"
+   ]
+  },
+  "Flour": {
+   "unit": "g",
+   "price": 0.173,
+   "pack": {
+    "label": "pack (150 g)",
+    "amount": 150,
+    "price": 26
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "all purpose flour",
+    "harina",
+    "plain flour",
+    "wheat flour"
+   ]
+  },
+  "Cornstarch": {
+   "unit": "g",
+   "price": 0.18,
+   "pack": {
+    "label": "pack (100 g)",
+    "amount": 100,
+    "price": 18
+   },
+   "category": "Pantry & seasonings",
+   "group": "other",
+   "aliases": [
+    "corn starch",
+    "maya cornstarch",
+    "cornflour"
+   ]
+  },
+  "Spaghetti": {
+   "unit": "g",
+   "price": 0.142,
+   "pack": {
+    "label": "pack (400 g)",
+    "amount": 400,
+    "price": 57
+   },
+   "category": "Rice & grains",
+   "group": "staple",
+   "aliases": [
+    "spaghetti pasta",
+    "spaghetti noodles",
+    "pasta spaghetti",
+    "linguine"
+   ]
+  }
+ },
+ "dishes": [
+  {
+   "name": "Sinangag at Itlog",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Fry day-old rice with garlic, then serve with a fried egg.",
+   "items": [
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Salt",
+     "quantity": 0.25
+    }
+   ]
+  },
+  {
+   "name": "Hotdog Silog",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Fry the hotdogs and an egg, then serve with garlic rice.",
+   "items": [
+    {
+     "ingredient": "Hotdog",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Longsilog",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Pan-fry the longganisa and an egg, then serve with garlic rice.",
+   "items": [
+    {
+     "ingredient": "Longganisa",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Tuyo at Sinangag",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Fry the dried fish until crisp and serve with garlic rice and tomato.",
+   "items": [
+    {
+     "ingredient": "Tuyo",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Champorado",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Simmer rice with cocoa until thick and sweeten to taste.",
+   "items": [
+    {
+     "ingredient": "Rice",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cocoa powder",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "name": "Pandesal with Peanut Butter",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Warm the pandesal and spread it with peanut butter. Add a banana on the side.",
+   "items": [
+    {
+     "ingredient": "Pandesal",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Peanut butter",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Banana",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Scrambled Egg with Tomato and Pandesal",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Saute onion and tomato, add beaten eggs and scramble. Serve with pandesal.",
+   "items": [
+    {
+     "ingredient": "Eggs",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Pandesal",
+     "quantity": 3
+    }
+   ]
+  },
+  {
+   "name": "Oatmeal with Saging",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Cook the oats in water until creamy, then top with sliced banana and sugar.",
+   "items": [
+    {
+     "ingredient": "Rolled oats",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Banana",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Tortang Talong",
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "description": "Grill the eggplant, dip it in beaten egg and fry. Serve with rice.",
+   "items": [
+    {
+     "ingredient": "Eggplant",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Lugaw na may Itlog",
+   "meals": [
+    "breakfast",
+    "dinner"
+   ],
+   "description": "Simmer rice with ginger and garlic into a thick porridge and top with a boiled egg.",
+   "items": [
+    {
+     "ingredient": "Rice",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Salt",
+     "quantity": 0.25
+    }
+   ]
+  },
+  {
+   "name": "Lugaw na may Manok",
+   "meals": [
+    "breakfast",
+    "dinner"
+   ],
+   "description": "Simmer rice with chicken, ginger and garlic until thick. Add an egg and calamansi.",
+   "items": [
+    {
+     "ingredient": "Rice",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Calamansi",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "name": "Corned Beef Silog",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Saute the corned beef with onion and serve with a fried egg and rice.",
+   "items": [
+    {
+     "ingredient": "Corned beef",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Egg Sandwich",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Fry an egg and put it between two slices of bread.",
+   "items": [
+    {
+     "ingredient": "Loaf bread",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Nilagang Kamote at Saging",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Boil the sweet potato and saba bananas until soft.",
+   "items": [
+    {
+     "ingredient": "Sweet potato",
+     "quantity": 250
+    },
+    {
+     "ingredient": "Banana",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Kamote at Saging",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Simmer sweet potato and saba in coconut milk and sugar until soft.",
+   "items": [
+    {
+     "ingredient": "Sweet potato",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Banana",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 80
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "name": "Luncheon Meat at Itlog",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Pan-fry slices of luncheon meat and an egg. Serve with rice.",
+   "items": [
+    {
+     "ingredient": "Luncheon meat",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Adobong Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken in soy sauce, vinegar and garlic until tender.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Baboy",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer pork in soy sauce, vinegar and garlic until tender.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Monggo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil mung beans until soft, then saute with garlic, onion, tomato and malunggay.",
+   "items": [
+    {
+     "ingredient": "Mung beans",
+     "quantity": 60
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Malunggay",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Monggo with Baboy",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil mung beans until soft, then saute with ground pork, onion, tomato and malunggay.",
+   "items": [
+    {
+     "ingredient": "Mung beans",
+     "quantity": 60
+    },
+    {
+     "ingredient": "Ground pork",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Malunggay",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pritong Galunggong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Salt the fish, fry until crisp and serve with tomato and rice.",
+   "items": [
+    {
+     "ingredient": "Galunggong",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Salt",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pritong Tilapia",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Salt the fish, fry until golden and serve with tomato and rice.",
+   "items": [
+    {
+     "ingredient": "Tilapia",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Salt",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Paksiw na Galunggong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer the fish in vinegar with ginger, garlic and eggplant.",
+   "items": [
+    {
+     "ingredient": "Galunggong",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 10
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Eggplant",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Sinigang na Baboy",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil pork until tender, add sinigang mix, tomato and onion, then the vegetables.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Sinigang mix",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Kangkong",
+     "quantity": 100
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Sinigang na Bangus",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil tomato and onion in water with sinigang mix, then add the fish and kangkong.",
+   "items": [
+    {
+     "ingredient": "Bangus",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Sinigang mix",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Kangkong",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Tinolang Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute ginger, garlic and onion, add chicken and water, then sayote and malunggay.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 10
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Sayote",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Malunggay",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Sayote with Itlog",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic and onion, add sliced sayote and egg, and cook until tender.",
+   "items": [
+    {
+     "ingredient": "Sayote",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Sardinas with Repolyo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic and onion, add the cabbage and sardines and simmer briefly.",
+   "items": [
+    {
+     "ingredient": "Cabbage",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Sardines",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Sardinas Guisado",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute onion and tomato, add sardines and simmer briefly.",
+   "items": [
+    {
+     "ingredient": "Sardines",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pinakbet",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer squash, string beans, okra, eggplant and bitter melon with a little pork and fish sauce.",
+   "items": [
+    {
+     "ingredient": "Squash",
+     "quantity": 100
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 60
+    },
+    {
+     "ingredient": "Okra",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Eggplant",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Kalabasa at Sitaw",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer squash and string beans in coconut milk with garlic, onion and ginger.",
+   "items": [
+    {
+     "ingredient": "Squash",
+     "quantity": 150
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 80
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Tortang Giniling",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Mix ground pork, onion and egg and fry into a flat omelet.",
+   "items": [
+    {
+     "ingredient": "Ground pork",
+     "quantity": 80
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 30
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Tokwa at Toyo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry the tofu until golden and serve with soy sauce, vinegar, onion and calamansi.",
+   "items": [
+    {
+     "ingredient": "Tofu",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Calamansi",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Kamatis at Itlog",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute onion and tomato, then add beaten eggs and cook until set.",
+   "items": [
+    {
+     "ingredient": "Eggs",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Corned Beef at Repolyo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic and onion, add the corned beef and cabbage and cook until tender.",
+   "items": [
+    {
+     "ingredient": "Corned beef",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cabbage",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Tuna",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic, onion and tomato, add the tuna and simmer briefly.",
+   "items": [
+    {
+     "ingredient": "Canned tuna",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pancit Canton with Gulay",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Cook the noodles with shredded cabbage and carrot and top with egg.",
+   "items": [
+    {
+     "ingredient": "Pancit canton",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cabbage",
+     "quantity": 80
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 30
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Instant Noodles with Itlog at Pechay",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Cook the noodles and pechay in the broth and drop in an egg.",
+   "items": [
+    {
+     "ingredient": "Instant noodles",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Pechay",
+     "quantity": 60
+    }
+   ]
+  },
+  {
+   "name": "Sopas",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil macaroni with hotdog, carrot and cabbage in evaporated milk and water.",
+   "items": [
+    {
+     "ingredient": "Macaroni",
+     "quantity": 60
+    },
+    {
+     "ingredient": "Hotdog",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Evaporated milk",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 30
+    },
+    {
+     "ingredient": "Cabbage",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Afritadang Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken with tomato, potato and carrot until the sauce thickens.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 60
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Giniling na Baboy with Patatas",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute ground pork with garlic and onion, then simmer with potato, carrot and tomato.",
+   "items": [
+    {
+     "ingredient": "Ground pork",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Nilagang Baboy",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil pork with onion and pepper until tender, then add potato and cabbage.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Cabbage",
+     "quantity": 80
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Ampalaya with Itlog",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic, onion and tomato, add sliced bitter melon, then stir in an egg.",
+   "items": [
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Pechay at Tokwa",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry the tofu, then saute with garlic, onion and pechay.",
+   "items": [
+    {
+     "ingredient": "Pechay",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Tofu",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pritong Tuyo with Kamatis",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry the dried fish until crisp and serve with tomato, calamansi and rice.",
+   "items": [
+    {
+     "ingredient": "Tuyo",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Calamansi",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Kamatis",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic and onion, add plenty of tomatoes and cook until soft and saucy. Serve with rice.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobo Fried Rice",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry rice with garlic and bits of pork, then season with soy sauce, vinegar and bay leaf.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.85
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 17
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "name": "Adobong Itlog",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer boiled or fried eggs in soy sauce, vinegar, garlic and onion until the sauce thickens.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.85
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Sitaw with Tofu",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute string beans and fried tofu, then simmer in soy sauce, vinegar and garlic.",
+   "items": [
+    {
+     "ingredient": "String beans",
+     "quantity": 36
+    },
+    {
+     "ingredient": "Tofu",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Bok Choy Adobo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Quickly cook pechay with lots of garlic in soy sauce and vinegar. Serve with rice.",
+   "items": [
+    {
+     "ingredient": "Pechay",
+     "quantity": 151
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3.25
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.05
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Okra with Pork",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Brown the pork, add okra and simmer in soy sauce, vinegar and garlic.",
+   "items": [
+    {
+     "ingredient": "Okra",
+     "quantity": 45
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.05
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Atay Ng Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken liver in soy sauce, vinegar, garlic and bay leaf until tender.",
+   "items": [
+    {
+     "ingredient": "Chicken liver",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.05
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Sayote",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic, onion and tomato with ground pork, then add sliced sayote and cook until soft.",
+   "items": [
+    {
+     "ingredient": "Sayote",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Ground pork",
+     "quantity": 28
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Sitaw",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Cook string beans with a little pork in soy sauce, vinegar and garlic until the sauce is almost dry.",
+   "items": [
+    {
+     "ingredient": "String beans",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 28
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Kangkong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry the pork, then cook the kangkong in soy sauce, vinegar and garlic until just tender.",
+   "items": [
+    {
+     "ingredient": "Kangkong",
+     "quantity": 63
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Poqui Poqui",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Grill the eggplant, then scramble it with tomato, onion and egg in a pan.",
+   "items": [
+    {
+     "ingredient": "Eggplant",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Chicken Adobo with Egg",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Simmer chicken in soy sauce, vinegar, garlic, pepper and bay leaf, then add a boiled egg to soak up the sauce.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 181
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.6
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.6
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.8
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.6
+    }
+   ]
+  },
+  {
+   "name": "Adobong Sitaw with Chicken",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute chicken with tomato, then add string beans, soy sauce, vinegar and bay leaf.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 42
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pesang Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil chicken with plenty of ginger, then add potato and cabbage and season with fish sauce.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 227
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 6.75
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Cabbage",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Lechon Kawali",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil the pork until tender, dry it well, then deep-fry until the skin is crisp. Serve with rice.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 151
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.85
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 8
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Nilagang Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil chicken slowly with garlic and onion until the broth is clear and the meat is tender.",
+   "items": [
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 300
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Daing na Bangus",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Marinate bangus in vinegar, garlic and pepper, then pan-fry until golden.",
+   "items": [
+    {
+     "ingredient": "Bangus",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Salt",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Manok sa Patis",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken in fish sauce, vinegar, garlic and bay leaf for a saltier, lighter adobo.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 300
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Chicken Adobo sa Gata",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken adobo, then finish with coconut milk until the sauce is creamy.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 227
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Garlic Fried Chicken",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Marinate chicken in fish sauce, calamansi and lots of garlic, then fry until crisp.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 300
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Calamansi",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 8
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Manok with Sayote",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken and sayote in coconut milk with ginger and onion.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 250
+    },
+    {
+     "ingredient": "Sayote",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Rellenong Talong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Grill the eggplant, stuff it with a mix of ground pork, tomato and onion, dip in egg and fry.",
+   "items": [
+    {
+     "ingredient": "Eggplant",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Ground pork",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Ampalaya With Egg",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Saute bitter melon with tomato, onion and garlic, then stir in beaten egg.",
+   "items": [
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Paksiw Na Tilapia",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer tilapia in vinegar with ginger, garlic, onion and chili until the sauce reduces.",
+   "items": [
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Tilapia",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Spicy Kangkong And Tofu Stir Fry",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Stir-fry fried tofu and kangkong with garlic and chili in a light oyster-soy sauce.",
+   "items": [
+    {
+     "ingredient": "Tofu",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Kangkong",
+     "quantity": 188
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 3.75
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cornstarch",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pinaputok na Tilapia",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Stuff a tilapia with tomato, onion and ginger, then fry it in butter until the skin splits open.",
+   "items": [
+    {
+     "ingredient": "Tilapia",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Butter",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Repolyo with Eggs",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Saute cabbage and carrot with garlic and onion, then scramble eggs into it.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 27
+    },
+    {
+     "ingredient": "Cabbage",
+     "quantity": 117
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.05
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Upo at Sardinas",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute garlic, onion and tomato, add canned sardines and sliced upo and cook until soft.",
+   "items": [
+    {
+     "ingredient": "Upo",
+     "quantity": 150
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Sardines",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Fish Escabeche",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry the fish, then top it with a sweet and sour sauce of vinegar, sugar, bell pepper and onion.",
+   "items": [
+    {
+     "ingredient": "Tilapia",
+     "quantity": 63
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Upo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute ground pork with garlic, onion and tomato, then add upo and cook until soft.",
+   "items": [
+    {
+     "ingredient": "Upo",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Ground pork",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Sayote with Shrimp",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute tomato and onion, add shrimp and sayote, then season with oyster sauce.",
+   "items": [
+    {
+     "ingredient": "Sayote",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Spicy Beef Tapa",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Marinate thin beef in soy sauce, vinegar, garlic, sugar and chili, then pan-fry. Great with garlic rice.",
+   "items": [
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 4.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Beef",
+     "quantity": 83
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Repolyo with Chicken",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute chicken and cabbage with bell pepper, garlic and onion, then season with oyster sauce.",
+   "items": [
+    {
+     "ingredient": "Cabbage",
+     "quantity": 88
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 28
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 75
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.4
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Ampalaya with Shrimp",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute bitter melon with shrimp, garlic, onion and a little egg.",
+   "items": [
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 83
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 40
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Upo with Pork",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Brown the pork, add tomato and upo, then season with oyster sauce.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Upo",
+     "quantity": 300
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Gulay",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer string beans with pork and shrimp in a garlicky saute.",
+   "items": [
+    {
+     "ingredient": "String beans",
+     "quantity": 45
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 43
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 45
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Spicy Pork Adobo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer pork in soy sauce, vinegar, oyster sauce and plenty of chili.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.4
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 7.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Lutik",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer squash with ground pork and shrimp in coconut milk, then add malunggay leaves.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 80
+    },
+    {
+     "ingredient": "Squash",
+     "quantity": 167
+    },
+    {
+     "ingredient": "Ground pork",
+     "quantity": 33
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 25
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Malunggay",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Repolyo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute cabbage with a little pork, bell pepper, garlic and onion.",
+   "items": [
+    {
+     "ingredient": "Cabbage",
+     "quantity": 175
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 28
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Chicken Adobo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken in vinegar, soy sauce, garlic, pepper and bay leaf until tender and saucy.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 227
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Sitaw with Pork",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Fry the pork, then add string beans, soy sauce and vinegar and simmer.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 63
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Upo at Hipon",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute shrimp with tomato and onion, then add upo and season with fish sauce.",
+   "items": [
+    {
+     "ingredient": "Shrimp",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Upo",
+     "quantity": 300
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Chicken Adobo with Crispy Potatoes",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Make a simple chicken adobo and serve it with pan-fried potatoes.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Galunggong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer galunggong in coconut milk with ginger, onion and okra.",
+   "items": [
+    {
+     "ingredient": "Galunggong",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 90
+    },
+    {
+     "ingredient": "Okra",
+     "quantity": 11
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Inun unan",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer tulingan in vinegar with ginger, chili, bitter melon and eggplant.",
+   "items": [
+    {
+     "ingredient": "Tulingan",
+     "quantity": 151
+    },
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 42
+    },
+    {
+     "ingredient": "Eggplant",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 4.25
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Crispy Fried Chicken Adobo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken in a light adobo sauce, coat it in flour and fry until crisp.",
+   "items": [
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 250
+    },
+    {
+     "ingredient": "Flour",
+     "quantity": 30
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pork Giniling",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Cook ground pork with potato, carrot and tomato sauce, and top with egg.",
+   "items": [
+    {
+     "ingredient": "Ground pork",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 25
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 17
+    },
+    {
+     "ingredient": "Tomato sauce",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.05
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Kalabasa, Sitaw at Hipon",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer squash, string beans and shrimp in coconut milk with chili.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 120
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Squash",
+     "quantity": 50
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Gulay",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute shrimp with string beans, eggplant, bitter melon, okra and patola in tomato and garlic.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "String beans",
+     "quantity": 42
+    },
+    {
+     "ingredient": "Eggplant",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 83
+    },
+    {
+     "ingredient": "Okra",
+     "quantity": 20
+    },
+    {
+     "ingredient": "Patola",
+     "quantity": 83
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Minced Pork with Kangkong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Stir-fry pork and kangkong with garlic, onion, soy sauce and oyster sauce.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Kangkong",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Pechay",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute ground pork with tomato, then add pechay and season with oyster sauce.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Ground pork",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Pechay",
+     "quantity": 250
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Seafood Sinigang",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer shrimp and bangus in a sour sinigang broth with radish and kangkong.",
+   "items": [
+    {
+     "ingredient": "Sinigang mix",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Radish",
+     "quantity": 25
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 0.85
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 42
+    },
+    {
+     "ingredient": "Bangus",
+     "quantity": 67
+    },
+    {
+     "ingredient": "Kangkong",
+     "quantity": 42
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "The Simplest Paksiw na Galunggong",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer galunggong in vinegar with ginger, garlic and bell pepper.",
+   "items": [
+    {
+     "ingredient": "Galunggong",
+     "quantity": 151
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 6.75
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2.75
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Pusit",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Cook squid in vinegar, soy sauce and lots of garlic until tender.",
+   "items": [
+    {
+     "ingredient": "Squid",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 7.5
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Paksiw na Isda",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer bangus in vinegar with ginger, garlic, onion and chili.",
+   "items": [
+    {
+     "ingredient": "Vinegar",
+     "quantity": 4
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Bangus",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 10
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 7.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pork and Chicken Adobo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer pork and chicken together in soy sauce, vinegar, garlic and bay leaf.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Oyster sauce",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Beef Adobo",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer beef in soy sauce, vinegar, garlic, pepper and bay leaf until tender.",
+   "items": [
+    {
+     "ingredient": "Beef",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Pata Sisig",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil, grill and chop the pork, then mix with onion, chicken liver and chili.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 167
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Chicken liver",
+     "quantity": 42
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 0.85
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Paksiw na Bangus",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer bangus in vinegar with ginger, eggplant, okra and bell pepper.",
+   "items": [
+    {
+     "ingredient": "Bangus",
+     "quantity": 170
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 7.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Eggplant",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Okra",
+     "quantity": 19
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 75
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginisang Ampalaya at Hipon",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Saute bitter melon with shrimp, tomato and egg, and season with fish sauce.",
+   "items": [
+    {
+     "ingredient": "Bitter melon",
+     "quantity": 250
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 57
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.05
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ilonggo-Style Karne Frita",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Marinate beef in soy sauce, calamansi and garlic, then fry with onion until browned.",
+   "items": [
+    {
+     "ingredient": "Beef",
+     "quantity": 125
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Calamansi",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Hipon",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer shrimp in coconut milk with ginger, garlic and chili.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 2.5
+    },
+    {
+     "ingredient": "Shrimp",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Chicken Afritada",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken in tomato sauce with potato, carrot and bell pepper.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Chicken",
+     "quantity": 250
+    },
+    {
+     "ingredient": "Tomato sauce",
+     "quantity": 29
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Carrot",
+     "quantity": 20
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Sinigang na Buto buto with Gabi",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Boil pork ribs until tender, then add gabi, radish, okra and sinigang mix.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 113
+    },
+    {
+     "ingredient": "Eggplant",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Radish",
+     "quantity": 38
+    },
+    {
+     "ingredient": "Okra",
+     "quantity": 19
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 3.75
+    },
+    {
+     "ingredient": "Sinigang mix",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Gabi",
+     "quantity": 100
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobo Pork Chops",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer pork chops in a thick adobo sauce, then pan-fry them for a browned finish.",
+   "items": [
+    {
+     "ingredient": "Pork",
+     "quantity": 227
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.75
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Adobong Puti",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer pork in vinegar, garlic and bay leaf without soy sauce for a lighter adobo.",
+   "items": [
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.35
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 1.75
+    },
+    {
+     "ingredient": "Pork",
+     "quantity": 227
+    },
+    {
+     "ingredient": "Vinegar",
+     "quantity": 2.75
+    },
+    {
+     "ingredient": "Bay leaf",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pepper",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.05
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Ginataang Manok",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "description": "Simmer chicken, potato and bell pepper in coconut milk with ginger and chili.",
+   "items": [
+    {
+     "ingredient": "Chicken",
+     "quantity": 200
+    },
+    {
+     "ingredient": "Potato",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.15
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Ginger",
+     "quantity": 6.75
+    },
+    {
+     "ingredient": "Coconut milk",
+     "quantity": 133
+    },
+    {
+     "ingredient": "Chili",
+     "quantity": 3.25
+    },
+    {
+     "ingredient": "Bell pepper",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Fish sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.65
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Homemade Beef Tapa",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "description": "Marinate beef in soy sauce and sugar, then pan-fry. Serve with garlic rice and egg.",
+   "items": [
+    {
+     "ingredient": "Beef",
+     "quantity": 170
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1.25
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Tofu Silog",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Pan-fry diced tofu until crisp and serve with garlic rice and a fried egg.",
+   "items": [
+    {
+     "ingredient": "Tofu",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Sardinas at Pandesal",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Warm canned sardines with sauteed garlic and onion, served with pandesal.",
+   "items": [
+    {
+     "ingredient": "Sardines",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pandesal",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Banana Peanut Butter Toast",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Spread peanut butter over toasted loaf bread and top with sliced saba banana.",
+   "items": [
+    {
+     "ingredient": "Loaf bread",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Peanut butter",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Banana",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Savory Garlic Oats with Egg",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Simmer rolled oats with soy sauce and garlic, then top with a fried egg.",
+   "items": [
+    {
+     "ingredient": "Rolled oats",
+     "quantity": 50
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Soy sauce",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Tuna Omelette at Kanin",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Fold flaked canned tuna and chopped onion into beaten eggs and serve with rice.",
+   "items": [
+    {
+     "ingredient": "Canned tuna",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Eggs",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Corned Beef Pandesal",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Saute corned beef with garlic and onion and tuck into warm pandesal.",
+   "items": [
+    {
+     "ingredient": "Corned beef",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Pandesal",
+     "quantity": 3
+    },
+    {
+     "ingredient": "Garlic",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Tortang Kamatis at Itlog",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Scramble eggs with ripe tomato and onion, served with steamed rice.",
+   "items": [
+    {
+     "ingredient": "Eggs",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Tomato",
+     "quantity": 0.5
+    },
+    {
+     "ingredient": "Onion",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Rice",
+     "quantity": 1.5
+    },
+    {
+     "ingredient": "Salt",
+     "quantity": 0.25
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "name": "Champorado at Tuyo",
+   "meals": [
+    "breakfast"
+   ],
+   "description": "Simmer cocoa powder and sugar with rice and milk, paired with fried tuyo.",
+   "items": [
+    {
+     "ingredient": "Rice",
+     "quantity": 1
+    },
+    {
+     "ingredient": "Cocoa powder",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Sugar",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Evaporated milk",
+     "quantity": 30
+    },
+    {
+     "ingredient": "Tuyo",
+     "quantity": 2
+    },
+    {
+     "ingredient": "Cooking oil",
+     "quantity": 0.5
+    }
+   ]
+  }
+ ]
+}

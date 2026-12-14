@@ -1,0 +1,15 @@
+{
+  "name": "baratomeal",
+  "version": "2.0.0",
+  "description": "Budget meal planner for Filipino students, built on a dataset, a trained pantry matcher and a search algorithm",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "train": "node train/train.js",
+    "dev": "node dev-server.js",
+    "test": "node --test"
+  }
+}

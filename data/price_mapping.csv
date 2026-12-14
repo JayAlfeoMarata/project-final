@@ -1,0 +1,57 @@
+ingredient,commodities,factor,note,source
+Rice,"RICE, WELL-MILLED, 1 KG",0.062,1 cup cooked rice is about 62 g of raw rice,psa
+Eggs,"FRESH EGG, CHICKEN, MEDIUM, 1 PC",1,price per piece,psa
+Chicken,"FRESH CHICKEN, FULLY DRESSED, BROILER, 1 KG",0.001,per gram,psa
+Pork,"FRESH PORK, KASIM, 1 KG|FRESH PORK, LIEMPO, 1 KG|FRESH PORK, MEAT WITH BONES, 1 KG",0.001,per gram; average of three cuts,psa
+Ground pork,"FRESH PORK, KASIM, 1 KG",0.001,per gram; kasim used as a stand-in because PSA has no ground pork,psa
+Galunggong,"FRESH FISH, ROUND SCAD, GALUNGGONG, MEDIUM, 1 KG",0.001,per gram,psa
+Bangus,"FRESH FISH, MILKFISH, BANGUS, MEDIUM, 1 KG",0.001,per gram,psa
+Tilapia,"FRESH FISH, TILAPIA, MEDIUM, 1 KG",0.001,per gram,psa
+Mung beans,"MONGGO, GREEN, 1 KG",0.001,per gram,psa
+Garlic,"GARLIC, IMPORTED, 1 KG",0.004,assumes 4 g per clove,psa
+Onion,"ONION RED CREOLE (BERMUDA RED), 1 KG",0.08,assumes 80 g per medium onion,psa
+Tomato,"TOMATO, 1 KG",0.06,assumes 60 g per tomato,psa
+Ginger,"GINGER, LOOSE, 1 KG",0.001,per gram,psa
+Eggplant,"EGGPLANT, LONG, PURPLE, 1 KG",0.13,assumes 130 g per eggplant,psa
+Cabbage,"CABBAGE, 1 KG",0.001,per gram,psa
+Sayote,"CHAYOTE, 1 KG",0.25,assumes 250 g per sayote,psa
+Squash,"SQUASH, 1 KG",0.001,per gram,psa
+String beans,String Beans (Sitao),0.001,"per gram; DA has an NCR price, PSA has none for NCR",da
+Okra,"OKRA, 1 KG",0.001,per gram,psa
+Bitter melon,"BITTER GOURD (AMPALAYA), FRUIT, 1 KG",0.001,per gram,psa
+Kangkong,"KANGKONG, 1 KG",0.001,per gram,psa
+Pechay,"PECHAY, NATIVE, 1 KG",0.001,per gram,psa
+Malunggay,"MALUNGGAY, 1 KG",0.02,assumes 20 g of leaves per cup,psa
+Potato,"POTATO, 1 KG",0.001,per gram,psa
+Carrot,"CARROT, 1 KG",0.001,per gram,psa
+Sweet potato,"SWEET POTATO (CAMOTE), 1 KG",0.001,per gram,psa
+Banana,Banana (Saba),0.09,assumes 90 g per saba banana,da
+Calamansi,"CALAMANSI, LOOSE, 1 KG",0.01,assumes 10 g per calamansi,psa
+Coconut milk,"MATURED COCONUT, MEDIUM, 1 PC",0.003333,assumes one coconut gives about 300 ml of coconut milk,psa
+Pancit canton,pack:Lucky Me! Pancit Canton Instant Noodles Original @ 80G|pack:Lucky Me! Pancit Canton Instant Noodles Kalamansi @ 80G,1,price of one 80 g pack,suki
+Instant noodles,pack:Lucky Me! Instant Noodle Soup Beef Na Beef @ 55G|pack:Lucky Me! Instant Noodle Soup Chicken Na Chicken @ 55G,1,price of one 55 g pack,suki
+Sardines,pack:555 Sardines In Tomato Sauce Easy-Open Can @ 155G|pack:Ligo Sardines in Tomato Sauce Easy Open @ 155G|pack:Mega Sardines In Tomato Sauce @ 155G,1,price of one 155 g can,suki
+Canned tuna,pack:Century Tuna Flakes In Oil Easy-open Can @ 155G|pack:555 Tuna Flakes In Oil Easy-open Can @ 155G,1,price of one 155 g can,suki
+Corned beef,pack:Argentina Corned Beef Easy-Open Can @ 150G|pack:Star Corned Beef Easy Open End @ 150G,1,price of one 150 g can; budget brands (Purefoods 150 g is PHP 88),suki
+Luncheon meat,CDO Luncheon Meat Chinese Style @ 165G|Shanghai Luncheon Meat @ 375G,0.165,one can is taken as 165 g,suki
+Hotdog,Purefoods Classic Tender Juicy Regular Hotdog @ 1KG|CDO Idol Hotdog Regular @ 1KG,0.05,assumes 50 g per hotdog,suki
+Longganisa,pack:Pampanga's Best Native Longaniza 6s @ 200G|pack:Pampanga's Best Skinless Longaniza 6s @ 225G,0.166667,one pack holds 6 pieces,suki
+Beef,"FRESH BEEF, MEAT WITH BONES, 1 KG|FRESH BEEF, PURE MEAT, 1 KG",0.001,per gram; average of beef with bones and pure meat,psa
+Shrimp,"FRESH SHRIMP, SUAJE, MEDIUM, 1 KG",0.001,per gram; suaje (white shrimp) is the cheapest shrimp listed,psa
+Squid,"FRESH SQUID, MEDIUM, 1 KG",0.001,per gram,psa
+Mussels,"FRESH SHELLS, TAHONG, 1 KG",0.001,"per gram, in the shell",psa
+Tulingan,"FRESH FISH, TULINGAN (FRIGATE TUNA), MEDIUM, 1 KG",0.001,per gram,psa
+Chicken liver,"EDIBLE OFFAL, LIVER, CHICKEN, FRESH, 1 KG",0.001,per gram,psa
+Chicken gizzard,"EDIBLE OFFAL, GIZZARD, CHICKEN, 1 KG",0.001,per gram,psa
+Cucumber,"CUCUMBER (PIPINO), 1 KG",0.001,per gram,psa
+Patola,"PATOLA, 1 KG",0.001,per gram,psa
+Upo,"COMMON GOURD (UPO), 1 KG",0.001,per gram,psa
+Baguio beans,"BAGUIO BEANS, 1 KG",0.001,per gram,psa
+Radish,"RADDISH (LABANOS), 1 KG",0.001,per gram,psa
+Gabi,"GABI TUBERS, TAGALOG, 1 KG",0.001,per gram,psa
+Corn,"WHOLE CORN ON THE COB, YELLOW, 1 KG",0.25,assumes 250 g per cob,psa
+Bell pepper,Bell Pepper (Green)|Bell Pepper (Red),0.001,per gram; average of green and red,da
+Chili,Chili (Green)|Chili (Siling labuyo),0.001,per gram; average of green chili and siling labuyo,da
+Celery,Celery,0.001,per gram,da
+Broccoli,Broccoli,0.001,per gram,da
+Cauliflower,Cauliflower,0.001,per gram,da

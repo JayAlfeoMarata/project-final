@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BaratoMeal: budget meal planner for Filipino students</title>
+  <meta name="description" content="Enter your daily budget and what you already have. Get a Filipino meal plan with costs and a grocery list.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231f6b3a'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23ffd23f' font-family='sans-serif' font-weight='bold'>₱</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before the page paints.
+    try { const t = localStorage.getItem("baratomeal.theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">BaratoMeal</a>
+    <nav aria-label="Main">
+      <button type="button" class="tab" id="tab-plan" aria-current="page">Planner</button>
+      <button type="button" class="tab" id="tab-saved">Saved plans <span id="saved-count"></span></button>
+    </nav>
+    <button type="button" class="button quiet" id="theme">Dark mode</button>
+  </header>
+
+  <main>
+    <div id="view-plan" class="planner">
+      <form id="form" class="panel" novalidate>
+        <h1>What can your budget feed you?</h1>
+
+        <label for="budget">Budget per day, for one person</label>
+        <div class="peso">
+          <span aria-hidden="true">₱</span>
+          <input id="budget" type="number" inputmode="numeric" min="50" max="5000" step="1" value="150" required>
+        </div>
+
+        <label for="days">Number of days</label>
+        <select id="days">
+          <option value="1">1 day</option>
+          <option value="2">2 days</option>
+          <option value="3" selected>3 days</option>
+          <option value="4">4 days</option>
+          <option value="5">5 days</option>
+          <option value="6">6 days</option>
+          <option value="7">7 days</option>
+        </select>
+
+        <label for="pantry">Ingredients you already have</label>
+        <div class="add">
+          <input id="pantry" type="text" maxlength="60" placeholder="e.g. itlog, bigas" autocomplete="off" enterkeyhint="done">
+          <button type="button" class="button" id="pantry-add">Add</button>
+        </div>
+        <ul id="chips" class="chips" aria-label="Your ingredients"></ul>
+        <div id="quick" class="quick" aria-label="Common ingredients"></div>
+
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <button type="submit" class="button primary" id="make">Make my meal plan</button>
+      </form>
+
+      <section id="results" aria-live="polite" aria-label="Your meal plan"></section>
+    </div>
+
+    <section id="view-saved" class="saved" hidden></section>
+  </main>
+
+  <footer>
+    Prices are estimates from our own price table: fresh food for the amount used, and pantry items (oil, sauces, spices) as whole packs bought once. Check prices before you shop,
+    and check ingredients if you have food allergies.
+  </footer>
+
+  <noscript><p class="error">BaratoMeal needs JavaScript turned on.</p></noscript>
+</body>
+</html>
